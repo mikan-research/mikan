@@ -117,7 +117,6 @@ def test_cli_power_json(capsys, true_diff):
         "analytic_power": analytic_power(n, disagreement, delta, true_diff, confidence),
         "simulated_power": simulated_power(n, disagreement, delta, true_diff, confidence, sims, seed),
         "min_detectable_margin": min_detectable_margin(n, disagreement, target_power, confidence),
+        "required_n": required_n(disagreement, delta, true_diff, target_power, confidence) if delta > true_diff else None,
     }
-    if delta > true_diff:
-        expected["required_n"] = required_n(disagreement, delta, true_diff, target_power, confidence)
     assert json.loads(capsys.readouterr().out) == expected

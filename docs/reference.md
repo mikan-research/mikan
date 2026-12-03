@@ -11,7 +11,7 @@
 | `mikan-eval selfcheck` | Pass rates for synthetic students with known gaps around δ | `--n`, `--disagreement`, `--delta`, `--datasets`, `--boot`, `--seed` |
 | `python -m mikan.eval.sweep` | `report` for every run folder against one teacher, plus `summary.md` / `summary.json` | `--task`, `--gold`, `--teacher` (run folder), `--runs` (folder of run folders), `--out` |
 
-With `power --json`, stdout contains one JSON object with the inputs and power estimates. The `required_n` field is included when `--delta` exceeds `--true-diff`.
+With `power --json`, stdout contains one JSON object with the inputs and power estimates. The `required_n` field is always present; it is `null` when `--delta` is not greater than `--true-diff`.
 
 ### Data (CPU)
 

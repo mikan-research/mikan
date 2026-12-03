@@ -52,9 +52,8 @@ def _cmd_power(args: argparse.Namespace) -> int:
             "analytic_power": analytic,
             "simulated_power": simulated,
             "min_detectable_margin": margin,
+            "required_n": sample_size,
         }
-        if sample_size is not None:
-            result["required_n"] = sample_size
         print(json.dumps(result, allow_nan=False))
         return 0
 
