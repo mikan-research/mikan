@@ -15,7 +15,7 @@ uv run pytest -q
 ```
 
 The tests need no GPU. Tests that use prepared data skip themselves until you run the data scripts
-(`mikan.data.banking77`, `mikan.data.massive`). Every command has `--help` for its full list of flags.
+(`mikan.data.banking77`, `mikan.data.massive`, `mikan.data.clinc150`). Every command has `--help` for its full list of flags.
 [docs/reference.md](docs/reference.md) lists the commands, file formats, task-config keys, scoring rules and
 code layout.
 

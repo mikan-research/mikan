@@ -38,6 +38,7 @@ With `power --json`, stdout contains one JSON object with the inputs and power e
 | Command | What it does | Main flags |
 |---|---|---|
 | `python -m mikan.data.banking77` | Banking77 splits, ranked few-shot pool, leakage removal | `--out`, `--seed`, `--val-frac`, `--fewshot-per-label` |
+| `python -m mikan.data.clinc150` | CLINC150 splits (150 intents + `oos`, 151 labels), official test as golden | `--out`, `--seed`, `--val-frac`, `--fewshot-per-label` |
 | `python -m mikan.data.massive` | MASSIVE frames splits (`en-US`, `de-DE`, `ja-JP`), slot-type-covering few-shot pool | `--out`, `--locale`, `--raw-dir`, `--seed`, `--fewshot-per-intent` |
 | `python -m mikan.data.fewnerd` | Few-NERD 8-coarse-type `json` splits, power-sized golden set, `schema.json` | `--out`, `--raw-dir`, `--seed`, `--n-train`, `--n-val`, `--n-golden`, `--fewshot-per-type` |
 | `python -m mikan.data.retrieve` | k nearest labelled examples per item (TF-IDF, word + CJK n-grams) to `retrieved.jsonl` | `--data`, `--k` |
