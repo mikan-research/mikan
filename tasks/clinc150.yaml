@@ -1,0 +1,17 @@
+# Pre-registered evaluation for CLINC150. Fix these values before any training run
+# and do not change them afterwards; the report records this file's SHA-256.
+
+name: clinc150
+metric: accuracy            # primary metric, decides pass/fail
+secondary_metrics: [macro_f1]
+delta: 0.02                 # agreed in issue #5: n = 5,500 resolves 2 points up to ~28% disagreement
+confidence: 0.95            # two-sided CI; the upper bound is compared with delta
+power: 0.8                  # target power for the test-set size check
+n_boot: 10000
+seed: 0
+
+# `oos` is scored as one more label (151 labels), so accuracy and macro-F1 count it like any intent.
+# It is 18% of the golden set (1,000 of 5,500); manifest.json records the share.
+# Relative paths are resolved from this file's folder. Created by `python -m mikan.data.clinc150`.
+labels_file: ../data/clinc150/labels.txt
+label_source: "CLINC150 official test split (dataset ground truth)"
